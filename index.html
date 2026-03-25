@@ -7,7 +7,7 @@ async function upload() {
   const formData = new FormData();
   formData.append("file", file);
 
-  const res = await fetch("https://xbkjpzdnfgdaiaxgwohy.supabase.co/functions/v1/create-suzuri-goods", {
+  const res = await fetch("https://xbkjpzdnfgdaiaxgwohy.supabase.co/functions/v1/create-item", {
     method: "POST",
     body: formData
   });
